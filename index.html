@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- The <head> holds page settings that the visitor doesn't see directly -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tip Calculator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- The <body> is everything the visitor sees -->
+  <main class="card">
+    <h1>Tip Calculator</h1>
+
+    <label for="bill">Bill amount ($)</label>
+    <input id="bill" type="number" min="0" step="0.01" placeholder="50.00">
+
+    <label for="tip">Tip: <span id="tip-label">15</span>%</label>
+    <input id="tip" type="range" min="0" max="30" value="15">
+
+    <label for="people">Number of people</label>
+    <input id="people" type="number" min="1" value="1">
+
+    <div class="results">
+      <p>Tip per person: <strong id="tip-each">$0.00</strong></p>
+      <p>Total per person: <strong id="total-each">$0.00</strong></p>
+    </div>
+  </main>
+
+  <!-- Load the JavaScript last so the HTML above already exists when it runs -->
+  <script src="app.js"></script>
+</body>
+</html>

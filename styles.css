@@ -1,0 +1,37 @@
+/* CSS controls how things look. Each block targets elements and sets styles. */
+body {
+  font-family: system-ui, sans-serif;
+  background: #f4f1ea;
+  min-height: 100vh;
+  display: flex;            /* flexbox: an easy way to center things */
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+
+.card {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  width: min(360px, 90vw);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+h1 { margin-top: 0; }
+
+input {
+  font-size: 1rem;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.results {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #eef6ee;
+  border-radius: 8px;
+}
