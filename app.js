@@ -10,9 +10,9 @@ const totalEach = document.getElementById('total-each');
 
 // 2. A function that does the math and updates the page
 function calculate() {
-  const bill = Number(billInput.value) || 0;          // "|| 0" means: use 0 if empty
+  const bill = Math.max(0, Number(billInput.value) || 0); // "|| 0" means: use 0 if empty. Math.max stops negatives
   const tipPercent = Number(tipInput.value);
-  const people = Math.max(1, Number(peopleInput.value) || 1);
+  const people = Math.max(1, Math.floor(Number(peopleInput.value)) || 1); // whole people only, at least 1
 
   const tipTotal = bill * (tipPercent / 100);
   const grandTotal = bill + tipTotal;
