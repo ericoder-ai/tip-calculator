@@ -1,7 +1,7 @@
 /* CSS controls how things look. Each block targets elements and sets styles. */
 body {
   font-family: system-ui, sans-serif;
-  background: #f4f1ea;
+  background: #e6eef5;
   min-height: 100vh;
   display: flex;            /* flexbox: an easy way to center things */
   align-items: center;
